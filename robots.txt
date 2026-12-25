@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://samseong-hotplace-review.xyz/sitemap.xml
-Sitemap: https://samseong-hotplace-review.xyz/sitemap-pages.xml
 Sitemap: https://samseong-hotplace-review.xyz/sitemap-index.xml
+
+Sitemap: https://samseong-hotplace-review.xyz/sitemap-pages.xml
